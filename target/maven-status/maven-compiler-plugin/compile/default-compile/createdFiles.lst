@@ -1,0 +1,13 @@
+com\mycompany\todogym\igu\inscripcion.class
+com\mycompany\todogym\igu\modifAlumno.class
+com\mycompany\todogym\persistencia\exceptions\PreexistingEntityException.class
+com\mycompany\todogym\TodoGym.class
+com\mycompany\todogym\persistencia\controladoraPersistencia.class
+com\mycompany\todogym\logica\Alumno.class
+com\mycompany\todogym\igu\pantallaPrincipal.class
+com\mycompany\todogym\logica\controladora.class
+com\mycompany\todogym\igu\Registro$1.class
+com\mycompany\todogym\igu\Registro.class
+com\mycompany\todogym\persistencia\exceptions\NonexistentEntityException.class
+com\mycompany\todogym\persistencia\AlumnoJpaController.class
+com\mycompany\todogym\persistencia\exceptions\IllegalOrphanException.class
